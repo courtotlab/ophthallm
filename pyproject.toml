@@ -1,0 +1,11 @@
+[project]
+name = "ophthallm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain-core>=1.4.8",
+    "langchain-ollama>=1.1.0",
+]
